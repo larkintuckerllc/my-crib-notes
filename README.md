@@ -37,3 +37,10 @@ Kueue decides when workloads can be admitted based on queue policy and resource 
 
 - [Cartoon (PDF)](notes/kueue-queues-quotas-and-admission.pdf)
 - [Written notes (Markdown)](notes/kueue-queues-quotas-and-admission.md)
+
+## Kueue MultiKueue
+
+This note builds on the Kueue cartoon and written notes above, then explains how Kueue dispatches workloads across manager and worker clusters.
+
+- [Cartoon (PDF)](notes/kueue-multikueue.pdf)
+- [Written notes (Markdown)](notes/kueue-multikueue.md)
