@@ -44,3 +44,10 @@ This note builds on the Kueue cartoon and written notes above, then explains how
 
 - [Cartoon (PDF)](notes/kueue-multikueue.pdf)
 - [Written notes (Markdown)](notes/kueue-multikueue.md)
+
+## GKE Workload Class Controller
+
+A PodDisruptionBudget limits how many Pods can be disrupted. A WorkloadClass can also set a maintenance window, and a cluster guardrail can limit how long the class defers maintenance.
+
+- [Cartoon (PDF)](notes/gke-workload-class-controller.pdf)
+- [Written notes (Markdown)](notes/gke-workload-class-controller.md)
