@@ -51,3 +51,10 @@ A PodDisruptionBudget limits how many Pods can be disrupted. A WorkloadClass can
 
 - [Cartoon (PDF)](notes/gke-workload-class-controller.pdf)
 - [Written notes (Markdown)](notes/gke-workload-class-controller.md)
+
+## Kubernetes Validating Admission Policies
+
+This comic introduces native validating admission policies, their matching and validation flow, and how a Policy can be reused through Bindings.
+
+- [Cartoon (PDF)](notes/kubernetes-validating-admission-policies.pdf)
+- [Written notes (Markdown)](notes/kubernetes-validating-admission-policies.md)
