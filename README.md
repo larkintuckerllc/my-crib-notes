@@ -58,3 +58,10 @@ This comic introduces native validating admission policies, their matching and v
 
 - [Cartoon (PDF)](notes/kubernetes-validating-admission-policies.pdf)
 - [Written notes (Markdown)](notes/kubernetes-validating-admission-policies.md)
+
+## Kubernetes Mutating Admission Policies
+
+This comic introduces MAP matching, mutation and reinvocation, list patch behavior, and parameterized defaults for multiple environments.
+
+- [Cartoon (PDF)](notes/kubernetes-mutating-admission-policies.pdf)
+- [Written notes (Markdown)](notes/kubernetes-mutating-admission-policies.md)
